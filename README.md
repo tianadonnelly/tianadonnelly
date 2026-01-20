@@ -1,7 +1,7 @@
 - 👋 Hi, I'm Tiana
 - 🌳 I'm interested in the use of statistical research for nature conservation
 - ⚒️ I'm currently learning R
-- 🔍 I'm also working on qualitative data analysis in the public policy sector
+- 🔍 I'm also learning qualitative data analysis in the public policy sector
 
 <!--
 **tianadonnelly/tianadonnelly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
