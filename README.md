@@ -1,6 +1,6 @@
 - 👋 Hi, I'm Tiana
 - 🌳 I'm interested in the use of statistical research for nature conservation
-- ⚒️ I'm currently learning R
+- ⚒️ I'm currently expanding my skills in spatial analysis
 
 <!--
 **tianadonnelly/tianadonnelly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
